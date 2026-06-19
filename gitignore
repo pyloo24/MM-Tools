@@ -1,0 +1,22 @@
+# Environnement virtuel
+venv/
+env/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Fichiers générés par l'application (à ne pas versionner)
+*.mp4
+*.mp3
+*.wav
+*.srt
+*.txt.txt
+
+# Modèles Whisper téléchargés (volumineux)
+*.pt
+
+# Système
+.DS_Store
+Thumbs.db

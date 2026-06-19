@@ -1,0 +1,10 @@
+# Téléchargement de vidéos (YouTube, Facebook, Instagram...)
+yt-dlp
+
+# Transcription audio/vidéo + génération de sous-titres SRT
+# (installe automatiquement torch, numpy, etc.)
+openai-whisper
+
+# --- NON inclus ici car ce ne sont PAS des paquets pip ---
+# tkinter  : interface graphique, fourni avec Python
+# ffmpeg   : logiciel système à installer séparément (voir le README)
